@@ -1,0 +1,66 @@
+/* FlavorFeed Website Styling */
+
+* {
+box-sizing: border-box;
+}
+
+body {
+margin: 0;
+font-family: Arial, sans-serif;
+background-color: #fffaf3;
+color: #333;
+}
+
+header {
+background-color: #e76f51;
+color: white;
+text-align: center;
+padding: 45px 20px;
+}
+
+header h1 {
+font-size: 42px;
+margin-bottom: 10px;
+}
+
+header p {
+font-size: 18px;
+}
+
+main {
+max-width: 1100px;
+margin: auto;
+padding: 30px 20px;
+}
+
+section {
+margin-bottom: 40px;
+}
+
+h2 {
+color: #d65a3a;
+}
+
+#recipe-container {
+display: grid;
+grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+gap: 20px;
+}
+
+.recipe-card {
+background: white;
+padding: 25px;
+border-radius: 12px;
+box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+}
+
+.recipe-card h3 {
+color: #e76f51;
+}
+
+footer {
+background-color: #333;
+color: white;
+text-align: center;
+padding: 20px;
+}
