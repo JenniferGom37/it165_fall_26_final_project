@@ -1,39 +1,114 @@
-# FlavorFeed – Recipe Collection Website
+
+# FlavorFeed – Culture, Wellness & Connection
 
 ## Project Description
-FlavorFeed is a full-stack web application designed to help users discover simple and delicious recipes. The website displays recipes along with their ingredients and calorie information.
+
+FlavorFeed is a recipe collection web application inspired by Dominican and Puerto Rican culinary traditions, cultural diversity, and everyday wellness. The application allows users to discover recipes, search by name or category, explore ingredients and cooking instructions, and access a personalized culinary dashboard. FlavorFeed celebrates the connection between food, culture, identity, and community.
+
+## Course Information
+
+- Course: IT165 – Full-Stack Web Application Development
+- Assignment 7: React Design for the Final Project
+- University: Monroe University
 
 ## Technologies Used
-- HTML5 for website structure
-- CSS3 for styling
-- JavaScript for frontend functionality
-- Node.js for the backend server
-- REST API for communication between frontend and backend
 
-## Project Features
-- Responsive website layout
-- Recipe cards with ingredients and calories
-- Backend API that provides recipe information
-- Dynamic recipe loading using JavaScript
+- React
+- Vite
+- React Router v7
+- JavaScript
+- HTML5
+- CSS3
+- JSON
+- Node.js
+- Git and GitHub
+
+## Main Features
+
+- Responsive landing page
+- Interactive recipe search
+- Six cultural and wellness-inspired recipes
+- Individual recipe detail pages
+- Demonstration login system
+- Email and password validation
+- Culinary dashboard
+- Custom 404 error page
+- Shared navigation bar and footer
+- Responsive desktop and mobile design
+
+## React Implementation
+
+The application uses functional components, reusable components,
+props, children, useState, useEffect, map(), useParams,
+useNavigate, NavLink, Link, and Outlet.
 
 ## Project Structure
-- backend/server.js – Node.js server and API
-- frontend/index.html – Website structure
-- frontend/style.css – Website design
-- frontend/script.js – API connection and recipe display
 
-## How to Run
+- backend/ - Original backend server
+- frontend/ - Original HTML, CSS, and JavaScript website
+- react-frontend/ - React application
+- react-frontend/src/components/ - Reusable components
+- react-frontend/src/pages/ - Website pages
+- react-frontend/src/data/ - Sample recipe data
+
+## Installation and Setup
+
 1. Install Node.js.
-2. Open the project folder in VS Code.
-3. Open the terminal.
-4. Run: node backend/server.js
-5. Open frontend/index.html in a browser.
+2. Clone or download this GitHub repository.
+3. Open the project folder in Visual Studio Code.
+4. Open the terminal.
+5. Run the following commands:
 
-## API Endpoint
-http://localhost:3000/api/recipes
+cd react-frontend
+npm install
+npm run dev
+
+6. Open the local URL displayed in the terminal.
+
+Default URL: http://localhost:5173/
+
+## Demonstration Login Credentials
+
+- Email: demo@flavorfeed.com
+- Password: Flavor2026!
+
+These credentials are for educational demonstration purposes only.
+Real authentication will be implemented in a future milestone.
+
+## Application Routes
+
+| Route | Description |
+| --- | --- |
+| / | FlavorFeed landing page |
+| /recipes | Searchable recipe collection |
+| /recipes/:id | Individual recipe details |
+| /login | Login form and validation |
+| /dashboard | Culinary dashboard and featured recipes |
+| * | Custom 404 Page Not Found |
+
+## Data and Authentication
+
+The React application currently uses local JSON sample data
+and mock authentication. Backend and database integration
+will be completed in a future development milestone.
 
 ## Future Improvements
-- Add more recipes
-- Add recipe search functionality
+
+- Expand the cultural recipe collection
+- Add professional recipe photography
 - Allow users to save favorite recipes
-- Add recipe images
+- Integrate secure user authentication
+- Connect React to the backend and database
+- Introduce personalized meal planning
+- Add nutritional information
+
+## Project Mission
+
+Every Flavor Tells a Story.
+
+FlavorFeed connects cultures, shares culinary traditions,
+and inspires healthier lifestyles through technology.
+
+Culture. Wellness. Connection.
+
+Copyright 2026 FlavorFeed.

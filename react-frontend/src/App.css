@@ -1,0 +1,484 @@
+
+/* FlavorFeed - Custom Website Design */
+
+/* Shared Layout */
+
+.site-layout {
+min-height: 100vh;
+display: flex;
+flex-direction: column;
+}
+
+.main-content {
+flex: 1;
+}
+
+/* Navigation */
+
+nav {
+background: var(--forest-green);
+color: white;
+padding: 20px 6%;
+display: flex;
+align-items: center;
+justify-content: space-between;
+flex-wrap: wrap;
+gap: 20px;
+}
+
+.navbar-brand,
+.logo,
+.brand {
+font-family: Georgia, serif;
+font-size: 30px;
+font-weight: bold;
+color: var(--gold);
+}
+
+.nav-links {
+display: flex;
+align-items: center;
+gap: 25px;
+flex-wrap: wrap;
+}
+
+nav a {
+color: white;
+transition: color 0.3s ease;
+}
+
+nav a:hover,
+nav a.active {
+color: var(--gold);
+}
+
+nav a.active {
+border-bottom: 2px solid var(--gold);
+}
+
+/* Landing Page */
+
+.hero,
+.hero-section,
+.landing-hero {
+background: linear-gradient(
+135deg,
+#18352a,
+#244638,
+#53745c
+);
+color: white;
+padding: 100px 8%;
+min-height: 440px;
+text-align: center;
+}
+
+.hero h1,
+.hero-section h1,
+.landing-hero h1 {
+color: white;
+font-size: clamp(38px, 6vw, 68px);
+margin: 20px 0;
+}
+
+.hero-label {
+color: var(--terracotta);
+font-size: 13px;
+font-weight: 700;
+letter-spacing: 3px;
+text-transform: uppercase;
+}
+
+.hero .hero-label,
+.hero-section .hero-label,
+.landing-hero .hero-label {
+color: var(--gold);
+}
+
+.hero p,
+.hero-section p,
+.landing-hero p {
+max-width: 750px;
+margin: 20px auto;
+font-size: 19px;
+}
+
+.hero-buttons {
+display: flex;
+justify-content: center;
+flex-wrap: wrap;
+gap: 15px;
+margin-top: 30px;
+}
+
+/* Buttons */
+
+.primary-button,
+.secondary-button {
+display: inline-block;
+border: 2px solid transparent;
+border-radius: 8px;
+padding: 12px 25px;
+font-weight: 600;
+transition: all 0.3s ease;
+text-align: center;
+}
+
+.primary-button {
+background: var(--forest-green);
+color: white;
+}
+
+.primary-button:hover {
+background: #18352a;
+transform: translateY(-2px);
+}
+
+.secondary-button {
+border-color: var(--forest-green);
+color: var(--forest-green);
+background: transparent;
+}
+
+.secondary-button:hover {
+background: var(--forest-green);
+color: white;
+}
+
+.hero-buttons .primary-button {
+background: var(--gold);
+color: var(--forest-green);
+}
+
+.hero-buttons .secondary-button {
+border-color: var(--gold);
+background: white;
+color: var(--forest-green);
+}
+
+/* Page Sections */
+
+.features-section,
+.featured-section,
+.recipes-page,
+.recipe-details,
+.dashboard-page {
+max-width: 1250px;
+margin: auto;
+padding: 60px 6%;
+}
+
+.page-heading {
+text-align: center;
+margin-bottom: 40px;
+}
+
+.page-heading h1 {
+font-size: clamp(30px, 5vw, 48px);
+margin-top: 15px;
+}
+
+.page-heading p {
+color: var(--muted);
+max-width: 750px;
+margin: 15px auto;
+}
+
+.section-heading {
+text-align: center;
+margin-bottom: 35px;
+}
+
+/* Reusable Cards */
+
+.content-card {
+background: white;
+border: 1px solid #e5dfd5;
+border-radius: 16px;
+padding: 28px;
+box-shadow: 0 8px 25px rgba(36, 70, 56, 0.08);
+transition: transform 0.3s ease,
+box-shadow 0.3s ease;
+}
+
+.content-card:hover {
+transform: translateY(-4px);
+box-shadow: 0 12px 30px rgba(36, 70, 56, 0.13);
+}
+
+.feature-grid,
+.recipe-grid,
+.dashboard-grid {
+display: grid;
+grid-template-columns: repeat(3, minmax(0, 1fr));
+gap: 25px;
+}
+
+.feature-card {
+text-align: center;
+}
+
+.recipe-card {
+display: flex;
+flex-direction: column;
+align-items: flex-start;
+}
+
+.recipe-card .primary-button {
+margin-top: auto;
+}
+
+.recipe-category {
+display: inline-block;
+background: #eee5d5;
+color: var(--forest-green);
+padding: 5px 13px;
+border-radius: 20px;
+font-size: 13px;
+font-weight: 600;
+margin-bottom: 15px;
+}
+
+.recipe-time {
+color: var(--muted);
+font-size: 14px;
+}
+
+/* Recipe Search */
+
+.search-container,
+.search-bar {
+max-width: 650px;
+margin: 0 auto 35px;
+}
+
+.search-input {
+width: 100%;
+padding: 15px 18px;
+border: 1px solid #c8cec6;
+border-radius: 10px;
+background: white;
+color: var(--charcoal);
+}
+
+.search-input:focus {
+border-color: var(--forest-green);
+}
+
+.empty-message,
+.loading-message {
+text-align: center;
+padding: 25px;
+color: var(--muted);
+}
+
+/* Recipe Details */
+
+.back-link {
+display: inline-block;
+color: var(--forest-green);
+font-weight: 600;
+margin-bottom: 25px;
+}
+
+.back-link:hover {
+text-decoration: underline;
+}
+
+.details-grid {
+display: grid;
+grid-template-columns: 1fr 2fr;
+gap: 25px;
+}
+
+.ingredients-card li {
+padding: 8px 0;
+border-bottom: 1px solid #eee5d5;
+}
+
+.instructions-card p {
+line-height: 1.9;
+}
+
+/* Login Page */
+
+.login-page {
+padding: 65px 20px;
+display: flex;
+justify-content: center;
+align-items: center;
+background: linear-gradient(
+135deg,
+#faf6ef,
+#e3eadf
+);
+min-height: 75vh;
+}
+
+.login-card {
+width: 100%;
+max-width: 520px;
+padding: 40px;
+}
+
+.login-card h1 {
+margin-top: 15px;
+font-size: 34px;
+}
+
+.form-group {
+margin-bottom: 20px;
+}
+
+.form-group label {
+display: block;
+font-weight: 600;
+margin-bottom: 8px;
+}
+
+.form-group input {
+width: 100%;
+padding: 13px;
+border: 1px solid #c8cec6;
+border-radius: 8px;
+background: white;
+color: var(--charcoal);
+}
+
+.login-button {
+width: 100%;
+margin-top: 10px;
+}
+
+.error-message {
+color: #a12626;
+background: #fff0f0;
+padding: 12px;
+border-radius: 8px;
+}
+
+.demo-credentials {
+margin-top: 25px;
+padding: 20px;
+background: var(--cream);
+border-radius: 10px;
+border-left: 4px solid var(--gold);
+}
+
+.demo-credentials p {
+margin-bottom: 5px;
+overflow-wrap: anywhere;
+}
+
+/* Dashboard */
+
+.stat-card strong {
+display: block;
+font-size: 44px;
+color: var(--forest-green);
+}
+
+.dashboard-page .featured-section {
+padding: 45px 0;
+}
+
+.dashboard-grid {
+margin-bottom: 30px;
+}
+
+/* 404 Page */
+
+.not-found-page {
+padding: 80px 20px;
+text-align: center;
+}
+
+.not-found-card {
+max-width: 700px;
+margin: auto;
+}
+
+.error-code {
+display: block;
+font-family: Georgia, serif;
+font-size: 100px;
+font-weight: bold;
+color: var(--terracotta);
+}
+
+/* Footer */
+
+footer {
+background: var(--forest-green);
+color: white;
+text-align: center;
+padding: 35px 6%;
+}
+
+footer h2,
+footer h3 {
+color: var(--gold);
+}
+
+footer small {
+color: #d5e1d7;
+}
+
+.footer-copyright {
+margin-bottom: 8px;
+}
+
+/* Tablet Design */
+
+@media (max-width: 900px) {
+.feature-grid,
+.recipe-grid,
+.dashboard-grid {
+grid-template-columns: repeat(2, minmax(0, 1fr));
+}
+}
+
+/* Mobile Responsive Design */
+
+@media (max-width: 600px) {
+nav {
+flex-direction: column;
+text-align: center;
+padding: 20px;
+}
+
+.nav-links {
+justify-content: center;
+gap: 15px;
+}
+
+.hero,
+.hero-section,
+.landing-hero {
+padding: 65px 20px;
+min-height: auto;
+}
+
+.feature-grid,
+.recipe-grid,
+.dashboard-grid,
+.details-grid {
+grid-template-columns: 1fr;
+}
+
+.content-card {
+padding: 22px;
+}
+
+.login-card {
+padding: 25px;
+}
+
+.hero-buttons {
+flex-direction: column;
+}
+
+.page-heading h1 {
+font-size: 32px;
+}
+}

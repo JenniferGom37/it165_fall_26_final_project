@@ -1,0 +1,98 @@
+
+[
+{
+"id": 1,
+"name": "Dominican Pollo Guisado",
+"category": "Caribbean",
+"time": "45 minutes",
+"description": "Traditional stewed chicken with peppers, onions, garlic, and Caribbean seasonings.",
+"ingredients": [
+"Chicken",
+"Bell peppers",
+"Onion",
+"Garlic",
+"Tomato sauce",
+"Oregano"
+],
+"instructions": "Season the chicken, brown it in a pot, add the vegetables and tomato sauce, and simmer until fully cooked."
+},
+{
+"id": 2,
+"name": "Puerto Rican Arroz con Gandules",
+"category": "Caribbean",
+"time": "40 minutes",
+"description": "Flavorful rice with pigeon peas, sofrito, and traditional Puerto Rican seasonings.",
+"ingredients": [
+"Rice",
+"Pigeon peas",
+"Sofrito",
+"Olive oil",
+"Tomato sauce",
+"Seasonings"
+],
+"instructions": "Saute the sofrito, add pigeon peas, rice, seasonings, and water. Cover and cook until the rice is tender."
+},
+{
+"id": 3,
+"name": "Avocado Quinoa Bowl",
+"category": "Healthy",
+"time": "20 minutes",
+"description": "A refreshing plant-based bowl with quinoa, avocado, and colorful vegetables.",
+"ingredients": [
+"Quinoa",
+"Avocado",
+"Cucumber",
+"Cherry tomatoes",
+"Lemon juice",
+"Olive oil"
+],
+"instructions": "Cook the quinoa, chop the vegetables, combine all ingredients, and finish with lemon juice and olive oil."
+},
+{
+"id": 4,
+"name": "Honey Garlic Salmon",
+"category": "Seafood",
+"time": "25 minutes",
+"description": "Tender salmon glazed with honey, garlic, and fresh lemon.",
+"ingredients": [
+"Salmon",
+"Honey",
+"Garlic",
+"Lemon",
+"Olive oil",
+"Black pepper"
+],
+"instructions": "Prepare the honey garlic glaze, brush it over the salmon, and bake at 400 degrees Fahrenheit until the internal temperature reaches 145 degrees Fahrenheit."
+},
+{
+"id": 5,
+"name": "Tropical Mango Smoothie",
+"category": "Beverages",
+"time": "5 minutes",
+"description": "A dairy-free tropical smoothie made with mango, pineapple, and coconut water.",
+"ingredients": [
+"Mango",
+"Pineapple",
+"Coconut water",
+"Banana",
+"Ice"
+],
+"instructions": "Combine all ingredients in a blender and blend until smooth."
+},
+{
+"id": 6,
+"name": "Cinnamon Almond Banana Muffins",
+"category": "Gluten-Free",
+"time": "30 minutes",
+"description": "Soft banana muffins prepared with almond flour and warm cinnamon.",
+"ingredients": [
+"Almond flour",
+"Bananas",
+"Eggs",
+"Cinnamon",
+"Baking powder",
+"Maple syrup"
+],
+"instructions": "Mix the ingredients, divide the batter into muffin cups, and bake at 350 degrees Fahrenheit until fully baked."
+}
+]
