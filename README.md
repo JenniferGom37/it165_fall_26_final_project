@@ -1,9 +1,9 @@
 
-# FlavorFeed – Culture, Wellness & Connection
+# Sazón & Salud– Culture, Wellness & Connection
 
 ## Project Description
 
-FlavorFeed is a recipe collection web application inspired by Dominican and Puerto Rican culinary traditions, cultural diversity, and everyday wellness. The application allows users to discover recipes, search by name or category, explore ingredients and cooking instructions, and access a personalized culinary dashboard. FlavorFeed celebrates the connection between food, culture, identity, and community.
+Sazón & Salud is a recipe collection web application inspired by Dominican and Puerto Rican culinary traditions, cultural diversity, and everyday wellness. The application allows users to discover recipes, search by name or category, explore ingredients and cooking instructions, and access a personalized culinary dashboard. FlavorFeed celebrates the connection between food, culture, identity, and community.
 
 ## Course Information
 
@@ -79,7 +79,7 @@ Real authentication will be implemented in a future milestone.
 
 | Route | Description |
 | --- | --- |
-| / | FlavorFeed landing page |
+| / | Sazón & Salud landing page |
 | /recipes | Searchable recipe collection |
 | /recipes/:id | Individual recipe details |
 | /login | Login form and validation |
@@ -106,9 +106,9 @@ will be completed in a future development milestone.
 
 Every Flavor Tells a Story.
 
-FlavorFeed connects cultures, shares culinary traditions,
+Sazón & Salud connects cultures, shares culinary traditions,
 and inspires healthier lifestyles through technology.
 
 Culture. Wellness. Connection.
 
-Copyright 2026 FlavorFeed.
+Copyright 2026 Sazón & Salud.
