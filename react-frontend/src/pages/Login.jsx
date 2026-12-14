@@ -49,7 +49,7 @@ return (
 YOUR CULINARY JOURNEY
 </span>
 
-<h1>Welcome to FlavorFeed</h1>
+<h1>Welcome to Your Sazón &amp; Salud Dashboard</h1>
 
 <p>
 Log in to explore your personal culinary space.

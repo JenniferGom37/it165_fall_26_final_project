@@ -14,7 +14,7 @@ return (
 YOUR PERSONAL CULINARY SPACE
 </span>
 
-<h1>Welcome to Your FlavorFeed Dashboard</h1>
+<h1>Welcome to Your Sazón &amp; Salud Dashboard</h1>
 
 <p>
 Find inspiration for your next meal and

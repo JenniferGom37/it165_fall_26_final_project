@@ -29,12 +29,12 @@ return (
 CULTURE. WELLNESS. CONNECTION.
 </span>
 
-<h1>Every Flavor Tells a Story</h1>
+<h1>Authentic Caribbean Flavor, Healthier Living</h1>
 
 <p>
-Discover a world of cultural recipes,
-nourishing meals, and culinary inspiration
-designed for everyday living.
+Discover healthier Dominican and Puerto Rican recipes
+that celebrate our culture, tradition, and love 
+for delicious food. 
 </p>
 
 <div className="hero-buttons">
